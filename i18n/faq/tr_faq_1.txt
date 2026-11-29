@@ -202,9 +202,11 @@ Hãy thử như sau.
 ⛔ Don't pull out the jammed paper!
 The toner hasn't set yet and can get on your hands. There are no tissues in the store.
 
-1. Leave the paper as it is, and file a [환불신청] (Refund request) on the PC desktop.
-2. For A4: send the print again from the PC, then pay and print at the other machine.
-3. For B4 or A3: first send the details on Naver TalkTalk, and wait for the manager's answer about whether there is a fix.
+1. Leave the jammed paper as it is.
+2. You can take the prints that already came out. You don't have to leave them.
+3. Count only the pages that didn't come out of what you paid for, and file a refund with [환불신청] (Refund request) on the PC desktop. If nothing came out, file for all the pages you paid for; if only some came out, file only for the pages that didn't come out.
+4. For A4: send only the missing pages again from the PC, then pay and print at the other machine.
+5. For B4 or A3: first send the details on Naver TalkTalk, and wait for the manager's answer about whether there is a fix.
    If the manager answers that there is no fix, we're sorry, but please file a refund and come back the next day.
 
 ⏰ You must file a refund within 5 days of the problem (Saturdays, Sundays and holidays count). We only check and process requests filed within 5 days. After that, we can't process the refund.
@@ -213,9 +215,11 @@ The toner hasn't set yet and can get on your hands. There are no tissues in the 
 ⛔ 不要把卡住的纸拉出来！
 碳粉还没定住，可能会沾到手上。店里没有纸巾。
 
-1. 纸保持原样，在电脑桌面上申请［환불신청］（申请退款）。
-2. A4 的话：在电脑上重新发送打印，在旁边的复合机上重新付款打印。
-3. B4、A3 的话：请先通过 Naver TalkTalk 发送情况，等待管理员回复是否有解决办法。
+1. 卡住的纸请保持原样。
+2. 已经打印出来的可以带走，不用留下。
+3. 在付款的张数中，只数出没打印出来的张数，在电脑桌面上用［환불신청］（申请退款）申请退款。一张都没出来的话，申请付款的全部张数；只出来一部分的话，只申请没出来的张数。
+4. A4 的话：只把没出来的部分在电脑上重新发送打印，在旁边的复合机上重新付款打印。
+5. B4、A3 的话：请先通过 Naver TalkTalk 发送情况，等待管理员回复是否有解决办法。
    如果管理员回复没有解决办法，很抱歉，请申请退款，第二天再来使用。
 
 ⏰ 必须在出问题当天起 5 天内（含周六、周日和公休日）申请退款。只有 5 天内申请的才会确认后处理。超过期限的，无法退款。
@@ -224,9 +228,11 @@ The toner hasn't set yet and can get on your hands. There are no tissues in the 
 ⛔ Đừng kéo tờ giấy bị kẹt ra!
 Mực chưa khô nên có thể dính vào tay. Cửa hàng không có khăn giấy.
 
-1. Để nguyên tờ giấy, rồi đăng ký [환불신청] (Đăng ký hoàn tiền) trên màn hình nền máy tính.
-2. Nếu là A4: gửi lệnh in lại từ máy tính, rồi thanh toán và in ở máy bên cạnh.
-3. Nếu là B4, A3: trước tiên hãy gửi nội dung qua Naver TalkTalk và chờ quản lý trả lời có cách xử lý không.
+1. Để nguyên tờ giấy bị kẹt.
+2. Bản in đã ra thì bạn mang về được, không cần để lại.
+3. Trong số trang đã thanh toán, chỉ đếm số trang chưa in ra và đăng ký hoàn tiền bằng [환불신청] (Đăng ký hoàn tiền) trên màn hình nền máy tính. Nếu không ra trang nào thì đăng ký toàn bộ số trang đã thanh toán; nếu chỉ ra một phần thì chỉ đăng ký số trang chưa ra.
+4. Nếu là A4: chỉ gửi lại phần chưa in ra từ máy tính, rồi thanh toán và in ở máy bên cạnh.
+5. Nếu là B4, A3: trước tiên hãy gửi nội dung qua Naver TalkTalk và chờ quản lý trả lời có cách xử lý không.
    Nếu quản lý trả lời không có cách xử lý, rất xin lỗi, hãy đăng ký hoàn tiền và quay lại vào hôm sau.
 
 ⏰ Phải đăng ký hoàn tiền trong vòng 5 ngày kể từ ngày xảy ra sự cố (tính cả thứ Bảy, Chủ nhật và ngày lễ). Chỉ những đăng ký trong 5 ngày mới được kiểm tra và xử lý. Quá hạn sẽ không được hoàn tiền.
@@ -322,6 +328,7 @@ Only these 4 line/color/shape problems are refunded. (For blank prints, paper ja
 📝 How to get a refund
 Leave the print in the store and file it with the [환불신청] (Refund request) icon on the PC desktop.
 ⚠️ If you don't leave the print, there is no refund.
+🔒 If there is personal information: cover it or tear that part so it can't be read. Or keep only the part with the print quality problem, and cut off and take the part with personal or sensitive information. Please be sure to leave the part with the print quality problem in the store so a manager can check it.
 ⚠️ If you don't file a refund by pressing the [환불신청] (Refund request) icon and filling it in, we can't process a refund.
 ⏰ You must file a refund within 5 days of the problem (Saturdays, Sundays and holidays count). We only check and process requests filed within 5 days. After that, we can't process the refund.
 
@@ -358,6 +365,7 @@ Leave the print in the store and file it with the [환불신청] (Refund request
 📝 退款方法
 把打印件留在店里，用电脑桌面上的［환불신청］（申请退款）图标申请。
 ⚠️ 不留下打印件的话，不予退款。
+🔒 有个人信息的话：请把有个人信息的部分遮住或撕掉，让人看不出来。或者只留下打印质量有问题的部分，把有个人信息或敏感信息的部分剪下来带走也可以。打印质量有问题的部分请一定留在店里，以便管理员确认。
 ⚠️ 不点［환불신청］（申请退款）图标填写内容申请退款的话，无法办理退款。
 ⏰ 必须在出问题当天起 5 天内（含周六、周日和公休日）申请退款。只有 5 天内申请的才会确认后处理。超过期限的，无法退款。
 
@@ -394,6 +402,7 @@ Chỉ 4 trường hợp lỗi sọc·màu·hình dạng dưới đây được h
 📝 Cách hoàn tiền
 Để lại bản in ở cửa hàng và đăng ký bằng biểu tượng [환불신청] (Đăng ký hoàn tiền) trên màn hình nền máy tính.
 ⚠️ Nếu không để lại bản in, sẽ không được hoàn tiền.
+🔒 Nếu có thông tin cá nhân: hãy che hoặc xé phần có thông tin cá nhân để không đọc được. Hoặc chỉ để lại phần bị lỗi chất lượng in, còn phần có thông tin cá nhân hay thông tin nhạy cảm thì cắt ra mang về cũng được. Phần bị lỗi chất lượng in hãy nhất định để lại ở cửa hàng để quản lý kiểm tra.
 ⚠️ Nếu không bấm biểu tượng [환불신청] (Đăng ký hoàn tiền) và điền nội dung để đăng ký, sẽ không xử lý hoàn tiền được.
 ⏰ Phải đăng ký hoàn tiền trong vòng 5 ngày kể từ ngày xảy ra sự cố (tính cả thứ Bảy, Chủ nhật và ngày lễ). Chỉ những đăng ký trong 5 ngày mới được kiểm tra và xử lý. Quá hạn sẽ không được hoàn tiền.
 

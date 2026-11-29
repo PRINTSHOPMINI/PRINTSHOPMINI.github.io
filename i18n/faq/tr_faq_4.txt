@@ -240,7 +240,8 @@ Nếu thanh toán bằng Apple Pay, hãy xem trong ứng dụng thẻ Hyundai: m
 - For a refund you must file a [환불접수] (Refund request). Without filing, there is no refund.
 - ⏰ You must file within 5 days of the problem (Saturdays, Sundays and holidays count). We only check and process requests filed within 5 days. After 5 days, we can't process the refund.
 - Filing doesn't mean an instant refund. A manager checks it, processes only eligible cases, and tells you the result separately at the contact you gave.
-- Leave the problem print in the store when you file. If you don't leave it, there is no refund.
+- For a print quality problem (lines, smudges, wrong colors), leave that print in the store when you file. If you don't leave it, there is no refund. You can cover or cut off and take the part with personal information.
+- For a paper jam, take the prints that came out and file only for the pages that didn't come out.
 [[btn:images/faq/btn-refund2.png|https://fax.printnuri.com/refund|Go to refund request]]
 💻 You can also file with the [환불신청] (Refund request) icon on the store PC desktop.
 
@@ -261,7 +262,7 @@ Nếu thanh toán bằng Apple Pay, hãy xem trong ứng dụng thẻ Hyundai: m
 
 📌 You didn't file
 - You didn't file, or 5 days have passed
-- You didn't leave the print
+- It was a print quality problem but you didn't leave the print
 - You left the store without contacting us
 
 📌 You didn't check before paying
@@ -322,7 +323,8 @@ Nếu thanh toán bằng Apple Pay, hãy xem trong ứng dụng thẻ Hyundai: m
 - 退款必须申请［환불접수］（退款申请）。不申请的话不予退款。
 - ⏰ 必须在出问题当天起 5 天内（含周六、周日和公休日）申请。只有 5 天内申请的才会确认后处理。超过 5 天无法退款。
 - 申请了也不是马上退款。管理员确认后只处理退款对象，结果另外通过申请时的联系方式通知您。
-- 有问题的打印件请留在店里再申请。不留下的话不予退款。
+- 打印质量问题（条纹·晕开·颜色异常）请把该打印件留在店里再申请。不留下的话不予退款。有个人信息的部分可以遮住或剪下带走。
+- 卡纸的话，已打印出来的请带走，只申请没打印出来的张数。
 [[btn:images/faq/btn-refund2.png|https://fax.printnuri.com/refund|去申请退款]]
 💻 也可以用店内电脑桌面上的［환불신청］（申请退款）图标申请。
 
@@ -343,7 +345,7 @@ Nếu thanh toán bằng Apple Pay, hãy xem trong ứng dụng thẻ Hyundai: m
 
 📌 没有申请的
 - 没有申请或超过 5 天的
-- 没留下打印件的
+- 打印质量问题却没留下打印件的
 - 不联系就离开门店的
 
 📌 付款前没确认的
@@ -404,7 +406,8 @@ Nếu thanh toán bằng Apple Pay, hãy xem trong ứng dụng thẻ Hyundai: m
 - Muốn hoàn tiền phải đăng ký [환불접수] (Đăng ký hoàn tiền). Không đăng ký thì không được hoàn tiền.
 - ⏰ Phải đăng ký trong vòng 5 ngày kể từ ngày xảy ra sự cố (tính cả thứ Bảy, Chủ nhật và ngày lễ). Chỉ những đăng ký trong 5 ngày mới được kiểm tra và xử lý. Quá 5 ngày sẽ không được hoàn tiền.
 - Đăng ký không có nghĩa là được hoàn tiền ngay. Quản lý kiểm tra, chỉ xử lý trường hợp đủ điều kiện, và báo kết quả riêng qua số liên lạc đã đăng ký.
-- Hãy để lại bản in bị lỗi ở cửa hàng khi đăng ký. Không để lại thì không được hoàn tiền.
+- Lỗi chất lượng in (sọc, lem, sai màu): hãy để lại bản in đó ở cửa hàng khi đăng ký. Không để lại thì không được hoàn tiền. Phần có thông tin cá nhân có thể che hoặc cắt ra mang về.
+- Kẹt giấy: bản in đã ra thì mang về, chỉ đăng ký số trang chưa in ra.
 [[btn:images/faq/btn-refund2.png|https://fax.printnuri.com/refund|Đi đăng ký hoàn tiền]]
 💻 Cũng có thể đăng ký bằng biểu tượng [환불신청] (Đăng ký hoàn tiền) trên màn hình nền máy tính cửa hàng.
 
@@ -425,7 +428,7 @@ Nếu thanh toán bằng Apple Pay, hãy xem trong ứng dụng thẻ Hyundai: m
 
 📌 Không đăng ký
 - Không đăng ký hoặc đã quá 5 ngày
-- Không để lại bản in
+- Lỗi chất lượng in nhưng không để lại bản in
 - Rời cửa hàng mà không liên hệ
 
 📌 Không kiểm tra trước khi thanh toán
@@ -853,12 +856,12 @@ Nếu thanh toán mà không kiểm tra rồi in ra thì không được hoàn t
 
 1. File it with the [환불신청] (Refund request) icon on the store PC desktop or on the refund request site.
 2. Write the last digits of your card, the amount, the time and the problem.
-3. Leave the problem print in the store when you file. (If you don't leave it, there is no refund)
+3. If you file for a print quality problem (lines, smudges, wrong colors, etc.), leave the problem print in the store when you file. (If you don't leave it, we can't check it, so there is no refund) If you file only for pages that didn't come out because of a paper jam, you can take the prints that came out.
 4. A manager checks what you filed.
 5. If a refund is possible, it's usually processed the next day. If card cancellation is hard, we refund to a bank account.
 
 ℹ️ A manager tells you separately whether you'll get a refund, at the contact you gave.
-💡 If you have a reason you can't leave the print, ask a manager on Naver TalkTalk.
+🔒 If there is personal information: cover it or tear that part so it can't be read. Or keep only the part with the print quality problem, and cut off and take the part with personal or sensitive information. Please be sure to leave the part with the print quality problem in the store so a manager can check it.
 
 💳 Toss kiosk payments are refunded like this.
 - They can't be cancelled electronically. We refund to a bank account.
@@ -873,12 +876,12 @@ Nếu thanh toán mà không kiểm tra rồi in ra thì không được hoàn t
 
 1. 在店内电脑桌面上的［환불신청］（申请退款）图标或退款申请网站上申请。
 2. 填写卡号后几位、金额、时间、问题内容。
-3. 有问题的打印件请留在店里再申请。（不留下的话不予退款）
+3. 因打印质量问题（条纹、晕开、颜色异常等）申请时，请把有问题的打印件留在店里再申请。（不留下的话无法确认，不予退款）因卡纸只申请没打印出来的张数时，已打印出来的可以带走。
 4. 管理员确认申请的内容。
 5. 可以退款的话，通常第二天处理。刷卡取消有困难的话，退到银行账户。
 
 ℹ️ 是否退款，管理员会通过申请时的联系方式另外通知您。
-💡 如果有不能留下打印件的情况，请通过 Naver TalkTalk 咨询管理员。
+🔒 有个人信息的话：请把有个人信息的部分遮住或撕掉，让人看不出来。或者只留下打印质量有问题的部分，把有个人信息或敏感信息的部分剪下来带走也可以。打印质量有问题的部分请一定留在店里，以便管理员确认。
 
 💳 在 Toss 自助机付的款，退款这样处理。
 - 不能在系统上取消付款。会退到银行账户。
@@ -893,12 +896,12 @@ Nếu thanh toán mà không kiểm tra rồi in ra thì không được hoàn t
 
 1. Đăng ký bằng biểu tượng [환불신청] (Đăng ký hoàn tiền) trên màn hình nền máy tính cửa hàng hoặc trên trang đăng ký hoàn tiền.
 2. Ghi các số cuối của thẻ, số tiền, thời gian và sự cố.
-3. Hãy để lại bản in bị lỗi ở cửa hàng khi đăng ký. (Không để lại thì không được hoàn tiền)
+3. Nếu đăng ký vì lỗi chất lượng in (sọc, lem, sai màu, v.v.), hãy để lại bản in bị lỗi ở cửa hàng khi đăng ký. (Không để lại thì không kiểm tra được nên không được hoàn tiền) Nếu chỉ đăng ký số trang chưa in ra do kẹt giấy, bạn có thể mang bản in đã ra về.
 4. Quản lý kiểm tra nội dung đã đăng ký.
 5. Nếu hoàn tiền được, thường được xử lý vào hôm sau. Nếu khó hủy trên thẻ, sẽ hoàn vào tài khoản ngân hàng.
 
 ℹ️ Quản lý sẽ báo riêng có được hoàn tiền hay không qua số liên lạc đã đăng ký.
-💡 Nếu có lý do không thể để lại bản in, hãy hỏi quản lý qua Naver TalkTalk.
+🔒 Nếu có thông tin cá nhân: hãy che hoặc xé phần có thông tin cá nhân để không đọc được. Hoặc chỉ để lại phần bị lỗi chất lượng in, còn phần có thông tin cá nhân hay thông tin nhạy cảm thì cắt ra mang về cũng được. Phần bị lỗi chất lượng in hãy nhất định để lại ở cửa hàng để quản lý kiểm tra.
 
 💳 Tiền thanh toán ở kiosk Toss được hoàn như sau.
 - Không hủy thanh toán trên hệ thống được. Chúng tôi hoàn tiền vào tài khoản ngân hàng.
