@@ -672,7 +672,7 @@ Một tệp phải có từ 2 trang trở lên mới in 2 mặt được.
 3. Change your PIN to a new number and print again.
 4. Look it up with the new number at the printer machine, then pay.
 
-💡 Unpaid items are deleted automatically after 30 minutes.
+💡 Unpaid items can no longer be found on the machine after 30 minutes.
 ⚠️ If you pay without checking the payment info screen, there is no refund.
 
 📖 Tap here for the picture guide.
@@ -687,7 +687,7 @@ Một tệp phải có từ 2 trang trở lên mới in 2 mặt được.
 3. 把个人识别码（PIN）换成新号码重新打印。
 4. 在复合机上用新号码查询后付款。
 
-💡 没付款的列表 30 分钟后会自动删除。
+💡 没付款的列表 30 分钟后在复合机上就查不到了。
 ⚠️ 没确认收费信息窗口就付款的，不予退款。
 
 📖 点这里查看详细的图片说明。
@@ -702,7 +702,7 @@ Một tệp phải có từ 2 trang trở lên mới in 2 mặt được.
 3. Đổi mã PIN sang số mới rồi in lại.
 4. Tìm bằng số mới ở máy in đa năng rồi thanh toán.
 
-💡 Danh sách chưa thanh toán sẽ tự xóa sau 30 phút.
+💡 Danh sách chưa thanh toán sẽ không tra cứu được trên máy in đa năng sau 30 phút.
 ⚠️ Thanh toán mà không kiểm tra màn hình thông tin thanh toán thì không được hoàn tiền.
 
 📖 Bấm vào đây để xem hướng dẫn bằng hình.

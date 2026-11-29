@@ -164,7 +164,12 @@ Try this.
 2. 🔄 If it still doesn't work, restart the PC and print again.
 3. 🔢 Check that the PIN you typed at the printer machine is the same as the PIN you typed on the PC.
 
-🗑️ Files are deleted automatically 30 minutes after you send them.
+🔢 Didn't you enter a personal ID number (PIN) on the PC?
+- [흑백출력] (B&W) / [컬러출력] (Color): you must enter 4 digits in the personal ID number window and press [확인] (OK) to find it on the machine. If you didn't enter a number or pressed [취소] (Cancel), it can't be found. Print again from the PC and enter 4 digits.
+- [증명서전용PIN9999] (certificate printer): the number 9999 is entered automatically. If you pressed [확인] (OK) / [인쇄] (Print), enter 9999 as the PIN on the machine to find it. If you pressed [취소] (Cancel) or closed the window, it can't be found.
+
+⏳ 30 minutes after you send it from the PC, it can no longer be found on the machine.
+⚠️ We can't help with documents printed from internet sites (documents with a print limit, or issued after payment). Please contact that site.
 #q zh: 文件发送了，复合机上却看不到文件。
 #a zh
 在复合机上输入 PIN 号码后，如果出现「검색된 인쇄 작업이 없습니다」（没有找到打印任务），请看下面。
@@ -179,7 +184,12 @@ Try this.
 2. 🔄 还是不行的话，重启电脑后重新打印。
 3. 🔢 确认在复合机上输入的 PIN 号码和在电脑上输入的个人识别码是否一样。
 
-🗑️ 发送 30 分钟后文件会自动删除。
+🔢 在电脑上没有输入个人识别号码（PIN）吗？
+- ［흑백출력］（黑白）·［컬러출력］（彩色）：必须在个人识别号码输入窗口输入 4 位数字并按［확인］（确认），才能在复合机上找到。没有输入号码或按了［취소］（取消）的话，就找不到了。请在电脑上重新打印并输入 4 位数字。
+- ［증명서전용PIN9999］（证书专用）：号码会自动输入为 9999。按了［확인］（确认）·［인쇄］（打印）的话，在复合机上的 PIN 号码处输入 9999 就能找到。按了［취소］（取消）或关闭窗口的话，就找不到了。
+
+⏳ 从电脑发送 30 分钟后，在复合机上就查不到了。
+⚠️ 从网站打印的文件（有打印次数限制的文件、付款后才能开具的文件）我们无法提供帮助。请咨询该网站。
 #q vi: Tôi đã gửi tệp nhưng không thấy tệp trên máy in đa năng.
 #a vi
 Nếu bạn đã nhập mã PIN ở máy in đa năng mà thấy '검색된 인쇄 작업이 없습니다' (Không tìm thấy lệnh in), hãy xem bên dưới.
@@ -194,7 +204,12 @@ Hãy thử như sau.
 2. 🔄 Nếu vẫn không được, khởi động lại máy tính rồi in lại.
 3. 🔢 Kiểm tra mã PIN nhập ở máy in đa năng có giống mã PIN đã nhập trên máy tính không.
 
-🗑️ Tệp sẽ tự động bị xóa 30 phút sau khi gửi.
+🔢 Bạn chưa nhập số nhận dạng cá nhân (PIN) trên máy tính?
+- [흑백출력] (đen trắng)·[컬러출력] (màu): phải nhập 4 chữ số vào cửa sổ nhập số nhận dạng cá nhân và bấm [확인] (OK) thì mới tìm được trên máy in đa năng. Nếu không nhập số hoặc bấm [취소] (Hủy) thì không tìm được. Hãy in lại từ máy tính và nhập 4 chữ số.
+- [증명서전용PIN9999] (máy in chứng chỉ): số 9999 được nhập tự động. Nếu đã bấm [확인] (OK)·[인쇄] (In), hãy nhập 9999 vào mục số PIN trên máy in đa năng để tìm. Nếu bấm [취소] (Hủy) hoặc đóng cửa sổ thì không tìm được.
+
+⏳ Sau 30 phút kể từ khi gửi từ máy tính, sẽ không tra cứu được trên máy in đa năng nữa.
+⚠️ Chúng tôi không thể hỗ trợ tài liệu in từ trang web (tài liệu giới hạn số lần in, tài liệu cấp sau khi thanh toán). Hãy liên hệ trang web đó.
 
 @@16
 #q en: Paper got jammed while printing or copying.
