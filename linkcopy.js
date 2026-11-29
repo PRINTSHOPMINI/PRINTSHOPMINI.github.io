@@ -24,7 +24,13 @@
     '.lc-t{font-size:12px;font-weight:700;color:var(--text3,#6B7684);white-space:nowrap;margin-right:2px}' +
     '.lc-b{flex:none;font:inherit;font-size:12px;font-weight:600;color:var(--blue,#1976D2);background:#fff;border:1px solid #CFE0F5;border-radius:999px;padding:5px 10px;cursor:pointer;white-space:nowrap}' +
     '.lc-b:hover{background:var(--blue-light,#E8F2FC)}' +
-    '.lc-b.ok{background:#22B24C;border-color:#22B24C;color:#fff}';
+    '.lc-b.ok{background:#22B24C;border-color:#22B24C;color:#fff}' +
+    '.lc-h{display:inline-flex;align-items:center;vertical-align:middle;margin-left:8px;font-size:12px;letter-spacing:0;line-height:1.2;font-weight:700}' +
+    '.lc-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;width:100%;margin:28px 0 0;padding:16px 22px;border-radius:14px;' +
+      'background:#E8F2FC;border:2px solid #1976D2;color:#0D47A1;font:inherit;font-size:14.5px;line-height:1.5;cursor:pointer;text-align:left}' +
+    '.lc-top span{font-weight:700}' +
+    '.lc-top b{font-weight:900;font-size:16px;color:#0D47A1}' +
+    '.lc-top:hover{background:#D6E8FA}';
   document.head.appendChild(css);
 
   var bar = document.createElement('div');
@@ -67,4 +73,33 @@
   bar.appendChild(inner);
   if (tabs) tabs.parentNode.insertBefore(bar, tabs.nextSibling);
   else firstSec.parentNode.insertBefore(bar, firstSec);
+
+  // 각 제목 옆 "🔗 링크 복사" 버튼
+  list.forEach(function (it) {
+    if (!it[1]) return;
+    var el = document.getElementById(it[1]);
+    if (!el) return;
+    var h = el.querySelector('.sec-h2') || (el.matches('.subhead,.step-h') ? el : null) ||
+            el.querySelector('.adfw-h,.mini-top') || el.firstElementChild;
+    if (!h) return;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'lc-b lc-h';
+    var label = '🔗 링크 복사';
+    b.textContent = label;
+    var url = BASE + page + '#' + it[1];
+    b.title = url;
+    b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); copy(url, b, label); });
+    h.appendChild(b);
+  });
+
+  // 각 섹션 끝 "맨 위 메뉴로 올라가기" 띠
+  Array.prototype.forEach.call(document.querySelectorAll('.sec > .sec-in'), function (box) {
+    var a = document.createElement('button');
+    a.type = 'button';
+    a.className = 'lc-top';
+    a.innerHTML = '<span>다른 내용을 보려면</span><b>⬆ 맨 위 메뉴로 올라가기</b>';
+    a.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    box.appendChild(a);
+  });
 })();
