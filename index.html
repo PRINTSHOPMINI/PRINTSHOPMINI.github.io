@@ -255,7 +255,7 @@ section.alt{background:var(--bg)}
 .bc-addr{font-size:12px;color:var(--text3);margin-bottom:8px}
 .bc-tags{display:flex;gap:5px;flex-wrap:wrap}
 .bc-t{font-size:10px;font-weight:700;padding:2px 8px;border-radius:50px}
-.t24{background:#ECFDF5;color:#065F46}.tpark{background:#FFF7ED;color:#92400E}
+.tsoon{background:#EA580C;color:#fff}.t24{background:#ECFDF5;color:#065F46}.tpark{background:#FFF7ED;color:#92400E}
 .topen{background:var(--blue-light);color:var(--blue)}.ta3{background:#F3E8FF;color:#6B21A8}
 .detail-panel{position:sticky;top:110px}
 .map-box{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;min-height:320px;display:flex;flex-direction:column}
@@ -698,7 +698,7 @@ var SB_URL='https://wbcfciiuiootbdezxfwy.supabase.co';
 var SB_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndiY2ZjaWl1aW9vdGJkZXp4Znd5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc1MjkyMTQsImV4cCI6MjA5MzEwNTIxNH0.UV4ukUXuAYKAqq85B4FTHO2BtIOqPaBHgAJN5lqyU5s';
 var SB_HDR={'apikey':SB_KEY,'Authorization':'Bearer '+SB_KEY};
 var branchesCache=[];
-var branchPhones={};
+var branchPhones={},branchInfo={};
 function escHtml(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 
 /* 메인 홍보 자리: inventory_config 의 home_promo({items:[{on,start,end,tag,title,desc,btn,link,video,poster}]})에서
@@ -734,7 +734,7 @@ async function loadBranches(){
   try{
     var r=await fetch(SB_URL+'/rest/v1/branches?order=region,sort_order,name',{headers:SB_HDR});
     var data=await r.json();
-    try{var pr=await fetch(SB_URL+'/rest/v1/inventory_config?key=eq.branch_phones',{headers:SB_HDR});var pj=await pr.json();branchPhones=(pj[0]&&pj[0].value)||{};}catch(e2){branchPhones={};}
+    try{var pr=await fetch(SB_URL+'/rest/v1/inventory_config?key=in.(branch_phones,branch_info)',{headers:SB_HDR});var pj=await pr.json();(pj||[]).forEach(function(c){if(c.key==='branch_phones')branchPhones=c.value||{};if(c.key==='branch_info')branchInfo=c.value||{};});}catch(e2){branchPhones={};}
     if(!Array.isArray(data))throw new Error();
     branchesCache=data;
     renderBranches(data);
@@ -744,6 +744,8 @@ async function loadBranches(){
     document.getElementById('branchList').innerHTML='<div style="padding:32px;text-align:center;color:var(--text3)">'+T('지점 정보를 불러오지 못했습니다.')+'</div>';
   }
 }
+/* 관리자 > 지점 탭에서 영업 여부를 '오픈 예정'으로 두면 카드에 주황 표시 (오픈 날짜가 있으면 날짜까지) */
+function soonTag(id){var i=branchInfo[String(id)]||{};if(i.status!=='오픈 예정')return '';var m=/^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(i.open_date||'');var t=m?T('{y}년 {m}월 {d}일 오픈').replace('{y}',m[1]).replace('{m}',+m[2]).replace('{d}',+m[3]):T('오픈 예정');return '<span class="bc-t tsoon">🎉 '+escHtml(t)+'</span>';}
 function renderBranches(branches){
   var list=document.getElementById('branchList');
   if(!branches.length){list.innerHTML='<div style="padding:32px;text-align:center;color:var(--text3)">'+T('등록된 지점이 없습니다.')+'</div>';return;}
@@ -757,6 +759,7 @@ function renderBranches(branches){
       html+='<div class="branch-card" data-id="'+b.id+'" data-region="'+escHtml(b.region)+'" onclick="selectBranchById(this,'+b.id+')">'+
         '<div class="bc-name">'+T('프린트샵미니')+' '+escHtml(b.name)+'</div>'+
         '<div class="bc-tags">'+
+          soonTag(b.id)+
           (b.hours24!==false?'<span class="bc-t t24">⏰ 24H</span>':'')+
           (b.subway?'<span class="bc-t topen">'+T('🚇 역세권')+'</span>':'')+
           (b.parking?'<span class="bc-t tpark">'+T('🅿️ 주차')+'</span>':'')+
