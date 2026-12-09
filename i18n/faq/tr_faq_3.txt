@@ -590,8 +590,8 @@ It's on the desk with the white binding·laminating machine (SAFA-BM100). Produc
 💸 Toss kiosk payments are refunded only to a bank account.
 - Money paid at the Toss kiosk is refunded minus a fee (1,000 won or more).
 - If the refund amount is less than 1,000 won, nothing is left to return after the fee.
-- Only one case is refunded without a fee: after paying, the printer machine or the laminating · binding machine broke and couldn't be used.
-- In all other cases (money left over from a prepaid top-up, wrong payment, double payment, not enough products, etc.) we refund minus the fee.
+- Refunds without a fee are only for problems on the store's side: after paying, the printer machine or the laminating · binding machine broke and couldn't be used, or a machine problem caused poor print quality (lines, smudges, etc.).
+- If you paid without reading the notices, or ask for a refund for your own reasons (money left over from a prepaid top-up, wrong payment, double payment, not enough products, etc.), we refund minus the fee.
 [[go:faq.html#faq-54|When and how are refunds processed?]]
 
 📖 Tap to learn how to do the job first.
@@ -666,8 +666,8 @@ It's on the desk with the white binding·laminating machine (SAFA-BM100). Produc
 💸 Toss 自助机的付款金额只能退到银行账户。
 - 在 Toss 自助机付的款，退款时会扣除手续费（1,000 韩元以上）后退回。
 - 退款金额不到 1,000 韩元的话，扣除手续费后就没有可退的金额了。
-- 不扣手续费退款的只有一种情况：付款后复合机或塑封·装订两用机故障而无法使用。
-- 其他情况（预付充值后剩下的钱、付错款、重复付款、商品数量不够等）都扣除手续费后退回。
+- 不扣手续费退款的只限门店方面的问题：付款后复合机或塑封·装订两用机故障而无法使用，或因机器问题打印质量不好（有线条、晕开等）。
+- 没看说明就付款，或因顾客自身原因申请退款的（预付充值后剩下的钱、付错款、重复付款、商品数量不够等），都扣除手续费后退回。
 [[go:faq.html#faq-54|退款什么时候、怎么处理？]]
 
 📖 想先了解操作方法的话请点击。
@@ -742,8 +742,8 @@ It's on the desk with the white binding·laminating machine (SAFA-BM100). Produc
 💸 Tiền thanh toán ở kiosk Toss chỉ hoàn vào tài khoản ngân hàng.
 - Tiền thanh toán ở kiosk Toss khi hoàn sẽ trừ phí (từ 1.000 won trở lên) rồi trả lại.
 - Nếu số tiền hoàn dưới 1.000 won thì sau khi trừ phí sẽ không còn tiền để trả lại.
-- Chỉ có một trường hợp hoàn tiền không mất phí: sau khi thanh toán, máy in đa năng hoặc máy ép · đóng sách bị hỏng nên không dùng được.
-- Các trường hợp khác (tiền còn dư sau khi nạp trả trước, thanh toán nhầm, thanh toán trùng, không đủ số lượng sản phẩm, v.v.) đều trừ phí rồi hoàn lại.
+- Chỉ hoàn tiền không mất phí khi lỗi thuộc về cửa hàng: sau khi thanh toán, máy in đa năng hoặc máy ép · đóng sách bị hỏng nên không dùng được, hoặc chất lượng in kém do lỗi máy (có vệt, lem, v.v.).
+- Nếu thanh toán mà không đọc hướng dẫn, hoặc xin hoàn tiền vì lý do của khách (tiền còn dư sau khi nạp trả trước, thanh toán nhầm, thanh toán trùng, không đủ số lượng sản phẩm, v.v.) thì đều trừ phí rồi hoàn lại.
 [[go:faq.html#faq-54|Hoàn tiền được xử lý khi nào và như thế nào?]]
 
 📖 Muốn biết cách làm trước, hãy bấm vào đây.

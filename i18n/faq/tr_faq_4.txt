@@ -248,7 +248,7 @@ Hãy đọc kỹ chính sách rồi mới đăng ký giảm phí.
 - You chose the Color printer but it came out black and white (we partly cancel: the total minus the B&W price)
 - The fax failed ([전송실패], Send failed) because the receiving number was wrong (we cancel the payment)
 - You couldn't laminate or bind because the machine broke (only unused pouches and heat-binding covers are refunded)
-- After paying at the Toss kiosk, the printer machine or the laminating · binding machine broke and couldn't be used (refunded without a fee)
+- Even if you paid at the Toss kiosk, machine breakdowns and poor print quality caused by the machine are refunded without a fee
 
 ❌ Not refunded
 
@@ -301,8 +301,8 @@ Hãy đọc kỹ chính sách rồi mới đăng ký giảm phí.
 - In the refund request, choose [직접입력] (Enter directly) as the reason, and write the bank name, account number and account holder's name.
 - Money paid at the Toss kiosk is refunded minus a fee (1,000 won or more).
 - If the refund amount is less than 1,000 won, nothing is left to return after the fee.
-- Only one case is refunded without a fee: after paying, the printer machine or the laminating · binding machine broke and couldn't be used.
-- In all other cases (money left over from a prepaid top-up, wrong payment, double payment, not enough products, etc.) we refund minus the fee.
+- Refunds without a fee are only for problems on the store's side: after paying, the printer machine or the laminating · binding machine broke and couldn't be used, or a machine problem caused poor print quality (lines, smudges, etc.).
+- If you paid without reading the notices, or ask for a refund for your own reasons (money left over from a prepaid top-up, wrong payment, double payment, not enough products, etc.), we refund minus the fee.
 - Prepaid money disappears after 20 minutes, and the top-up card is shared by all customers, so leftover money can't be used next time. Pay only the exact amount.
 - For products, check that the quantity you need is on display before paying.
 
@@ -338,7 +338,7 @@ Hãy đọc kỹ chính sách rồi mới đăng ký giảm phí.
 - 选了彩色打印机却打印成黑白（从总付款金额中减去黑白金额，部分取消剩下的部分）
 - 传真接收号码写错而［전송실패］（发送失败）的（取消付款）
 - 因塑封·热熔装订机器故障而没能使用的（只退没用的塑封膜、热熔装订封面）
-- 在 Toss 自助机付款后，复合机或塑封·装订两用机故障而无法使用的（不扣手续费退款）
+- 即使在 Toss 自助机付款，机器故障或因机器问题导致的打印质量问题也不扣手续费退款
 
 ❌ 不能退款的情况
 
@@ -391,8 +391,8 @@ Hãy đọc kỹ chính sách rồi mới đăng ký giảm phí.
 - 申请退款时把理由选为［직접입력］（直接输入），写上银行名称、账号、账户持有人姓名。
 - 在 Toss 自助机付的款，退款时会扣除手续费（1,000 韩元以上）后退回。
 - 退款金额不到 1,000 韩元的话，扣除手续费后就没有可退的金额了。
-- 不扣手续费退款的只有一种情况：付款后复合机或塑封·装订两用机故障而无法使用。
-- 其他情况（预付充值后剩下的钱、付错款、重复付款、商品数量不够等）都扣除手续费后退回。
+- 不扣手续费退款的只限门店方面的问题：付款后复合机或塑封·装订两用机故障而无法使用，或因机器问题打印质量不好（有线条、晕开等）。
+- 没看说明就付款，或因顾客自身原因申请退款的（预付充值后剩下的钱、付错款、重复付款、商品数量不够等），都扣除手续费后退回。
 - 预付充值的钱 20 分钟后就没了，充值卡是店里所有顾客一起用的，剩下的钱下次不能用。请只付准确的金额。
 - 买商品时，请先确认需要的数量是否有陈列，再付款。
 
@@ -428,7 +428,7 @@ Hãy đọc kỹ chính sách rồi mới đăng ký giảm phí.
 - Đã chọn máy in màu mà in ra đen trắng (hủy một phần: tổng tiền trừ giá đen trắng)
 - Fax bị [전송실패] (Gửi thất bại) vì ghi sai số nhận (hủy thanh toán)
 - Không ép hay đóng sách được vì máy hỏng (chỉ hoàn túi ép, bìa đóng nhiệt chưa dùng)
-- Sau khi thanh toán ở kiosk Toss, máy in đa năng hoặc máy ép · đóng sách bị hỏng nên không dùng được (hoàn tiền không mất phí)
+- Dù thanh toán ở kiosk Toss, máy hỏng hoặc chất lượng in kém do lỗi máy vẫn được hoàn tiền không mất phí
 
 ❌ Trường hợp không được hoàn tiền
 
@@ -481,8 +481,8 @@ Hãy đọc kỹ chính sách rồi mới đăng ký giảm phí.
 - Khi đăng ký hoàn tiền, chọn lý do là [직접입력] (Nhập trực tiếp), rồi ghi tên ngân hàng, số tài khoản, tên chủ tài khoản.
 - Tiền thanh toán ở kiosk Toss khi hoàn sẽ trừ phí (từ 1.000 won trở lên) rồi trả lại.
 - Nếu số tiền hoàn dưới 1.000 won thì sau khi trừ phí sẽ không còn tiền để trả lại.
-- Chỉ có một trường hợp hoàn tiền không mất phí: sau khi thanh toán, máy in đa năng hoặc máy ép · đóng sách bị hỏng nên không dùng được.
-- Các trường hợp khác (tiền còn dư sau khi nạp trả trước, thanh toán nhầm, thanh toán trùng, không đủ số lượng sản phẩm, v.v.) đều trừ phí rồi hoàn lại.
+- Chỉ hoàn tiền không mất phí khi lỗi thuộc về cửa hàng: sau khi thanh toán, máy in đa năng hoặc máy ép · đóng sách bị hỏng nên không dùng được, hoặc chất lượng in kém do lỗi máy (có vệt, lem, v.v.).
+- Nếu thanh toán mà không đọc hướng dẫn, hoặc xin hoàn tiền vì lý do của khách (tiền còn dư sau khi nạp trả trước, thanh toán nhầm, thanh toán trùng, không đủ số lượng sản phẩm, v.v.) thì đều trừ phí rồi hoàn lại.
 - Tiền nạp trả trước sẽ mất sau 20 phút, và thẻ nạp tiền dùng chung cho mọi khách nên tiền còn dư không dùng được lần sau. Hãy chỉ thanh toán đúng số tiền.
 - Với sản phẩm, hãy kiểm tra trên kệ có đủ số lượng cần trước khi thanh toán.
 
@@ -770,7 +770,7 @@ Without filing, there is no refund.
 Machine problems like printer breakdowns, paper jams, toner smudges and blank prints are handled by the store.
 (Blank prints only count when the printer machine is broken. Blank pages from user mistakes are not refunded.)
 
-💳 If you paid at the Toss kiosk, we refund minus a fee (1,000 won or more). Refunds without a fee are only when, after paying, the printer machine or the laminating · binding machine broke and couldn't be used.
+💳 If you paid at the Toss kiosk, we refund minus a fee (1,000 won or more). Refunds without a fee are only for problems on the store's side, such as a machine breakdown or poor print quality caused by the machine.
 [[go:faq.html#faq-70|Refunds at a glance: what is and isn't refunded]]
 
 ❌ Hard to refund or reprint
@@ -810,7 +810,7 @@ If you pay without checking and it prints, there is no refund.
 打印机故障、卡纸、碳粉晕开、打印出白纸这类机器问题，由门店处理。
 （打印出白纸也只限于复合机故障的情况。因使用者失误打出的白纸不予退款。）
 
-💳 在 Toss 自助机付款的，会扣除手续费（1,000 韩元以上）后退回。不扣手续费退款的只限付款后复合机或塑封·装订两用机故障而无法使用的情况。
+💳 在 Toss 自助机付款的，会扣除手续费（1,000 韩元以上）后退回。不扣手续费退款的只限机器故障或因机器问题导致打印质量不好等门店方面的问题。
 [[go:faq.html#faq-70|一眼看懂能退款和不能退款的情况]]
 
 ❌ 很难退款·重印的情况
@@ -850,7 +850,7 @@ Không đăng ký thì không được hoàn tiền.
 Lỗi máy như máy in hỏng, kẹt giấy, lem mực, ra giấy trắng thì cửa hàng xử lý.
 (Ra giấy trắng chỉ tính khi máy in đa năng hỏng. Giấy trắng do người dùng làm sai thì không hoàn tiền.)
 
-💳 Nếu thanh toán ở kiosk Toss, sẽ trừ phí (từ 1.000 won trở lên) rồi hoàn lại. Chỉ hoàn không mất phí khi sau khi thanh toán, máy in đa năng hoặc máy ép · đóng sách bị hỏng nên không dùng được.
+💳 Nếu thanh toán ở kiosk Toss, sẽ trừ phí (từ 1.000 won trở lên) rồi hoàn lại. Chỉ hoàn không mất phí khi lỗi thuộc về cửa hàng, như máy hỏng hoặc chất lượng in kém do lỗi máy.
 [[go:faq.html#faq-70|Xem nhanh: trường hợp được và không được hoàn tiền]]
 
 ❌ Khó hoàn tiền·in lại
@@ -898,8 +898,8 @@ Nếu thanh toán mà không kiểm tra rồi in ra thì không được hoàn t
 - When filing, choose [직접입력] (Enter directly) as the reason and enter the bank name, account number and account holder's name.
 - Money paid at the Toss kiosk is refunded minus a fee (1,000 won or more).
 - If the refund amount is less than 1,000 won, nothing is left to return after the fee.
-- Only one case is refunded without a fee: after paying, the printer machine or the laminating · binding machine broke and couldn't be used.
-- In all other cases (money left over from a prepaid top-up, wrong payment, double payment, not enough products, etc.) we refund minus the fee.
+- Refunds without a fee are only for problems on the store's side: after paying, the printer machine or the laminating · binding machine broke and couldn't be used, or a machine problem caused poor print quality (lines, smudges, etc.).
+- If you paid without reading the notices, or ask for a refund for your own reasons (money left over from a prepaid top-up, wrong payment, double payment, not enough products, etc.), we refund minus the fee.
 - Prepaid money disappears after 20 minutes, and the top-up card is shared by all customers, so leftover money can't be used next time. Pay only the exact amount.
 - For products, check that the quantity you need is on display before paying.
 - There are warnings posted on the Toss kiosk, so please read them.
@@ -923,8 +923,8 @@ Nếu thanh toán mà không kiểm tra rồi in ra thì không được hoàn t
 - 申请退款时把理由选为［직접입력］（直接输入），输入银行名称、账号、账户持有人姓名。
 - 在 Toss 自助机付的款，退款时会扣除手续费（1,000 韩元以上）后退回。
 - 退款金额不到 1,000 韩元的话，扣除手续费后就没有可退的金额了。
-- 不扣手续费退款的只有一种情况：付款后复合机或塑封·装订两用机故障而无法使用。
-- 其他情况（预付充值后剩下的钱、付错款、重复付款、商品数量不够等）都扣除手续费后退回。
+- 不扣手续费退款的只限门店方面的问题：付款后复合机或塑封·装订两用机故障而无法使用，或因机器问题打印质量不好（有线条、晕开等）。
+- 没看说明就付款，或因顾客自身原因申请退款的（预付充值后剩下的钱、付错款、重复付款、商品数量不够等），都扣除手续费后退回。
 - 预付充值的钱 20 分钟后就没了，充值卡是店里所有顾客一起用的，剩下的钱下次不能用。请只付准确的金额。
 - 买商品时，请先确认需要的数量是否有陈列，再付款。
 - Toss 自助机上贴着注意事项，请一定阅读。
@@ -948,8 +948,8 @@ Nếu thanh toán mà không kiểm tra rồi in ra thì không được hoàn t
 - Khi đăng ký hoàn tiền, chọn lý do là [직접입력] (Nhập trực tiếp) rồi nhập tên ngân hàng, số tài khoản, tên chủ tài khoản.
 - Tiền thanh toán ở kiosk Toss khi hoàn sẽ trừ phí (từ 1.000 won trở lên) rồi trả lại.
 - Nếu số tiền hoàn dưới 1.000 won thì sau khi trừ phí sẽ không còn tiền để trả lại.
-- Chỉ có một trường hợp hoàn tiền không mất phí: sau khi thanh toán, máy in đa năng hoặc máy ép · đóng sách bị hỏng nên không dùng được.
-- Các trường hợp khác (tiền còn dư sau khi nạp trả trước, thanh toán nhầm, thanh toán trùng, không đủ số lượng sản phẩm, v.v.) đều trừ phí rồi hoàn lại.
+- Chỉ hoàn tiền không mất phí khi lỗi thuộc về cửa hàng: sau khi thanh toán, máy in đa năng hoặc máy ép · đóng sách bị hỏng nên không dùng được, hoặc chất lượng in kém do lỗi máy (có vệt, lem, v.v.).
+- Nếu thanh toán mà không đọc hướng dẫn, hoặc xin hoàn tiền vì lý do của khách (tiền còn dư sau khi nạp trả trước, thanh toán nhầm, thanh toán trùng, không đủ số lượng sản phẩm, v.v.) thì đều trừ phí rồi hoàn lại.
 - Tiền nạp trả trước sẽ mất sau 20 phút, và thẻ nạp tiền dùng chung cho mọi khách nên tiền còn dư không dùng được lần sau. Hãy chỉ thanh toán đúng số tiền.
 - Với sản phẩm, hãy kiểm tra trên kệ có đủ số lượng cần trước khi thanh toán.
 - Trên kiosk Toss có dán lưu ý, hãy đọc kỹ.
