@@ -31,7 +31,7 @@ Read the policy carefully before applying for the discount.
 7. When "주차 할인권이 등록되었습니다" (Parking discount registered) appears, you're done.
 
 🔎 Tap to see how to find the approval number.
-[[go:faq.html#faq-6|How to find the Samsung Pay · Apple Pay approval number]]
+[[go:faq.html#faq-78|How to find the approval number for phone payments (Samsung Pay · Apple Pay · Kakao Pay · Naver Pay)]]
 
 ⚠️ If you see these screens, do this
 - "결제 정보를 찾을 수가 없습니다" (Payment info not found): check the store, card type and card number (approval number) again.
@@ -80,7 +80,7 @@ PRINTSHOPMINI 不提供停车优惠。🙏
 7. 出现“주차 할인권이 등록되었습니다”（停车优惠券已登记）就完成了。
 
 🔎 想知道怎么确认批准号，请点击。
-[[go:faq.html#faq-6|确认三星支付·Apple Pay 批准号的方法]]
+[[go:faq.html#faq-78|手机支付（三星支付·Apple Pay·Kakao Pay·Naver Pay）批准号确认方法]]
 
 ⚠️ 出现这些画面时请这样做
 - “결제 정보를 찾을 수가 없습니다”（找不到付款信息）：请重新确认门店、卡类型、卡号（批准号）。
@@ -129,7 +129,7 @@ Hãy đọc kỹ chính sách rồi mới đăng ký giảm phí.
 7. Khi hiện "주차 할인권이 등록되었습니다" (Đã đăng ký phiếu giảm phí) là xong.
 
 🔎 Muốn biết cách xem số phê duyệt, hãy bấm vào đây.
-[[go:faq.html#faq-6|Cách xem số phê duyệt Samsung Pay · Apple Pay]]
+[[go:faq.html#faq-78|Cách xem số phê duyệt khi thanh toán bằng điện thoại (Samsung Pay · Apple Pay · Kakao Pay · Naver Pay)]]
 
 ⚠️ Nếu hiện những màn hình này, hãy làm thế này
 - "결제 정보를 찾을 수가 없습니다" (Không tìm thấy thông tin thanh toán): kiểm tra lại cửa hàng, loại thẻ, số thẻ (số phê duyệt).
@@ -169,10 +169,7 @@ Hãy đọc kỹ chính sách rồi mới đăng ký giảm phí.
 6. Press [발급하기] (Issue), and when the window opens, press [다운로드] (Download) to save the file. Please wait a moment while the file is made.
 
 🔎 Where do I find the approval number?
-If you paid with Samsung Pay, in the Samsung Pay app tap the card you used → the payment. The 8-digit [승인번호] (approval number) appears.
-[[wide:images/faq/pay-approve-samsung3.jpg]]
-If you paid with Apple Pay, check it in the Hyundai Card app: ≡ menu → [카드 이용 내역] (Card usage) → [최근 이용 내역] (Recent usage) → tap the 굿러닝파트너 payment to see the [승인번호] (approval number).
-[[wide:images/faq/pay-approve-apple3.jpg]]
+[[go:faq.html#faq-78|How to find the approval number for phone payments (Samsung Pay · Apple Pay · Kakao Pay · Naver Pay)]]
 
 ⚠️ If "결제 정보를 찾을 수가 없습니다" (Payment info not found) appears, check the store, payment date and card number (approval number) again and search.
 💡 If you paid several times with the same card, the receipts may come out combined.
@@ -197,10 +194,7 @@ If you paid with Apple Pay, check it in the Hyundai Card app: ≡ menu → [카�
 6. 按［발급하기］（开具），出现窗口后按［다운로드］（下载）保存文件。生成文件期间请稍等。
 
 🔎 批准号在哪里看？
-用三星支付付款的话，在三星支付应用里点付款用的卡 → 付款记录，会出现 8 位［승인번호］（批准号）。
-[[wide:images/faq/pay-approve-samsung3.jpg]]
-用 Apple Pay 付款的话，在现代卡应用里确认：≡ 菜单 →［카드 이용 내역］（刷卡记录）→［최근 이용 내역］（最近记录）→ 点 굿러닝파트너 的付款，就会出现［승인번호］（批准号）。
-[[wide:images/faq/pay-approve-apple3.jpg]]
+[[go:faq.html#faq-78|手机支付（三星支付·Apple Pay·Kakao Pay·Naver Pay）批准号确认方法]]
 
 ⚠️ 出现“결제 정보를 찾을 수가 없습니다”（找不到付款信息）的话，请重新确认门店、付款日期、卡号（批准号）再查询。
 💡 用同一张卡付了好几次款的话，收据可能会合并开出。
@@ -225,10 +219,7 @@ If you paid with Apple Pay, check it in the Hyundai Card app: ≡ menu → [카�
 6. Bấm [발급하기] (Xuất), khi cửa sổ hiện ra thì bấm [다운로드] (Tải xuống) để lưu tệp. Chờ một chút trong lúc tạo tệp.
 
 🔎 Số phê duyệt xem ở đâu?
-Nếu thanh toán bằng Samsung Pay, trong ứng dụng Samsung Pay bấm vào thẻ đã dùng → giao dịch. Số [승인번호] (số phê duyệt) 8 chữ số sẽ hiện ra.
-[[wide:images/faq/pay-approve-samsung3.jpg]]
-Nếu thanh toán bằng Apple Pay, hãy xem trong ứng dụng thẻ Hyundai: menu ≡ → [카드 이용 내역] (Lịch sử dùng thẻ) → [최근 이용 내역] (Gần đây) → bấm giao dịch 굿러닝파트너 để thấy [승인번호] (số phê duyệt).
-[[wide:images/faq/pay-approve-apple3.jpg]]
+[[go:faq.html#faq-78|Cách xem số phê duyệt khi thanh toán bằng điện thoại (Samsung Pay · Apple Pay · Kakao Pay · Naver Pay)]]
 
 ⚠️ Nếu hiện "결제 정보를 찾을 수가 없습니다" (Không tìm thấy thông tin thanh toán), hãy kiểm tra lại cửa hàng, ngày thanh toán, số thẻ (số phê duyệt) rồi tìm lại.
 💡 Nếu thanh toán nhiều lần bằng cùng một thẻ, hóa đơn có thể được gộp lại.
@@ -1368,7 +1359,7 @@ This happens because the PDF file has a page with a different size.
 7. Press [비밀번호 요청] (Request password), and the box password is sent by text to the phone number you entered.
 
 🔎 Tap to see how to find the approval number.
-[[go:faq.html#faq-6|How to find the Samsung Pay · Apple Pay approval number]]
+[[go:faq.html#faq-78|How to find the approval number for phone payments (Samsung Pay · Apple Pay · Kakao Pay · Naver Pay)]]
 
 ⚠️ If you see these screens, do this
 - "결제 정보를 찾을 수가 없습니다" (Payment info not found): check the store, date, time, amount and card number (approval number) again.
@@ -1403,7 +1394,7 @@ This happens because the PDF file has a page with a different size.
 7. 按［비밀번호 요청］（申请密码），保管箱密码会通过短信发到输入的手机上。
 
 🔎 想知道怎么确认批准号，请点击。
-[[go:faq.html#faq-6|确认三星支付·Apple Pay 批准号的方法]]
+[[go:faq.html#faq-78|手机支付（三星支付·Apple Pay·Kakao Pay·Naver Pay）批准号确认方法]]
 
 ⚠️ 出现这些画面时请这样做
 - “결제 정보를 찾을 수가 없습니다”（找不到付款信息）：请重新确认门店、日期、时间、金额、卡号（批准号）。
@@ -1438,7 +1429,7 @@ This happens because the PDF file has a page with a different size.
 7. Bấm [비밀번호 요청] (Yêu cầu mật khẩu), mật khẩu hộp sẽ được gửi qua tin nhắn đến số điện thoại đã nhập.
 
 🔎 Muốn biết cách xem số phê duyệt, hãy bấm vào đây.
-[[go:faq.html#faq-6|Cách xem số phê duyệt Samsung Pay · Apple Pay]]
+[[go:faq.html#faq-78|Cách xem số phê duyệt khi thanh toán bằng điện thoại (Samsung Pay · Apple Pay · Kakao Pay · Naver Pay)]]
 
 ⚠️ Nếu hiện những màn hình này, hãy làm thế này
 - "결제 정보를 찾을 수가 없습니다" (Không tìm thấy thông tin thanh toán): kiểm tra lại cửa hàng, ngày, giờ, số tiền, số thẻ (số phê duyệt).
@@ -1954,3 +1945,137 @@ Có thể phòng tránh bằng cách xem trước, làm theo hướng dẫn sử
 📖 Xem chi tiết hơn ở bên dưới.
 [[go:faq.html#faq-70|Xem nhanh: trường hợp được và không được hoàn tiền]]
 [[go:guide-print.html|Xem chi tiết cách in]]
+
+@@78
+#q en: Where do I find the approval number for a phone payment (Samsung Pay · Apple Pay · Kakao Pay · Naver Pay)?
+#a en
+🔎 If you paid by phone, enter the [승인번호(8자리)] (8-digit approval number) on the parking discount · receipt · lost-and-found sites.
+You can find the approval number in the app you paid with.
+👇 Find how you paid and follow the pictures. Tap a picture to see it bigger.
+
+📱 Samsung Pay (Galaxy)
+1. Swipe up from the very bottom of the screen. Your card appears.
+2. Tap the card.
+3. In the usage history, tap the 굿러닝파트너 payment.
+4. The [승인번호] (approval number) appears.
+[[wide:images/faq/pay-approve-samsung4.jpg]]
+
+🍎 Apple Pay (iPhone)
+Apple Pay is paid with a Hyundai Card. Check it in the Hyundai Card app.
+1. Open the Hyundai Card app and tap the ☰ menu.
+2. Tap [카드 이용 내역] (Card usage) → [최근 이용 내역] (Recent usage).
+3. Tap the 굿러닝파트너 payment to see the [승인번호] (approval number).
+⚠️ The card number shown on the screen is different from your real card number. Please enter the approval number.
+[[wide:images/faq/pay-approve-apple4.jpg]]
+
+💛 Kakao Pay
+1. In KakaoTalk, tap [더보기(•••)] (More) at the bottom.
+2. Tap [pay], then [결제내역] (Payment history) at the top right.
+3. Tap the 굿러닝파트너 payment.
+4. Tap [거래확인증] (Transaction certificate) at the bottom to see the [승인번호] (approval number).
+iPhone screen
+[[wide:images/faq/pay-approve-kakao-iphone.jpg]]
+Galaxy screen
+[[wide:images/faq/pay-approve-kakao-galaxy.jpg]]
+
+💚 Naver Pay
+1. In the Naver app, tap [N Pay] at the top left.
+2. Tap [결제내역] (Payment history), then [현장결제] (In-store payment).
+3. Tap the 굿러닝파트너 payment to see the [승인번호] (approval number).
+iPhone screen
+[[wide:images/faq/pay-approve-naver-iphone.jpg]]
+Galaxy screen
+[[wide:images/faq/pay-approve-naver-galaxy.jpg]]
+
+❓ If you can't see the approval number
+- Try tapping [영수증 보기] (View receipt) or [거래확인증] (Transaction certificate).
+- If it's still not there, check your card company app or the payment text message.
+💡 The screens may look a little different depending on the app version.
+#q zh: 手机支付（三星支付·Apple Pay·Kakao Pay·Naver Pay）的批准号在哪里看？
+#a zh
+🔎 用手机付款的话，在停车优惠·收据·失物确认网站上输入［승인번호(8자리)］（批准号 8 位）。
+批准号可以在付款用的应用里看到。
+👇 找到自己的付款方式，照着图片做。点图片可以放大。
+
+📱 三星支付（Galaxy）
+1. 从屏幕最下面往上滑，会出现卡。
+2. 点卡。
+3. 在使用记录里点 굿러닝파트너 的付款。
+4. 会出现［승인번호］（批准号）。
+[[wide:images/faq/pay-approve-samsung4.jpg]]
+
+🍎 Apple Pay（iPhone）
+Apple Pay 是用现代卡付款的。请在现代卡应用里确认。
+1. 打开现代卡应用，点 ☰ 菜单。
+2. 点［카드 이용 내역］（刷卡记录）→［최근 이용 내역］（最近记录）。
+3. 点 굿러닝파트너 的付款，就会出现［승인번호］（批准号）。
+⚠️ 屏幕上显示的卡号和实体卡号不一样。请输入批准号。
+[[wide:images/faq/pay-approve-apple4.jpg]]
+
+💛 Kakao Pay
+1. 在 KakaoTalk 下面点［더보기(•••)］（更多）。
+2. 点［pay］，再点右上角［결제내역］（付款记录）。
+3. 点 굿러닝파트너 的付款。
+4. 点最下面的［거래확인증］（交易确认书），就会出现［승인번호］（批准号）。
+iPhone 画面
+[[wide:images/faq/pay-approve-kakao-iphone.jpg]]
+Galaxy 画面
+[[wide:images/faq/pay-approve-kakao-galaxy.jpg]]
+
+💚 Naver Pay
+1. 在 Naver 应用左上角点［N Pay］。
+2. 点［결제내역］（付款记录），再点［현장결제］（现场付款）。
+3. 点 굿러닝파트너 的付款，就会出现［승인번호］（批准号）。
+iPhone 画面
+[[wide:images/faq/pay-approve-naver-iphone.jpg]]
+Galaxy 画面
+[[wide:images/faq/pay-approve-naver-galaxy.jpg]]
+
+❓ 看不到批准号的话
+- 试着点［영수증 보기］（查看收据）或［거래확인증］（交易确认书）。
+- 还是没有的话，请在信用卡公司应用或付款短信里确认。
+💡 根据应用版本，画面可能会有点不一样。
+#q vi: Số phê duyệt khi thanh toán bằng điện thoại (Samsung Pay · Apple Pay · Kakao Pay · Naver Pay) xem ở đâu?
+#a vi
+🔎 Nếu thanh toán bằng điện thoại, hãy nhập [승인번호(8자리)] (số phê duyệt 8 số) ở trang giảm giá đỗ xe · hóa đơn · kiểm tra đồ thất lạc.
+Số phê duyệt xem được trong ứng dụng bạn đã dùng để thanh toán.
+👇 Tìm cách bạn đã thanh toán và làm theo hình. Bấm vào hình để xem to hơn.
+
+📱 Samsung Pay (Galaxy)
+1. Vuốt lên từ mép dưới cùng của màn hình. Thẻ sẽ hiện ra.
+2. Bấm vào thẻ.
+3. Trong lịch sử sử dụng, bấm vào giao dịch 굿러닝파트너.
+4. [승인번호] (số phê duyệt) sẽ hiện ra.
+[[wide:images/faq/pay-approve-samsung4.jpg]]
+
+🍎 Apple Pay (iPhone)
+Apple Pay thanh toán bằng thẻ Hyundai. Hãy xem trong ứng dụng thẻ Hyundai.
+1. Mở ứng dụng thẻ Hyundai và bấm menu ☰.
+2. Bấm [카드 이용 내역] (Lịch sử dùng thẻ) → [최근 이용 내역] (Gần đây).
+3. Bấm giao dịch 굿러닝파트너 để thấy [승인번호] (số phê duyệt).
+⚠️ Số thẻ hiện trên màn hình khác với số thẻ thật. Hãy nhập số phê duyệt.
+[[wide:images/faq/pay-approve-apple4.jpg]]
+
+💛 Kakao Pay
+1. Trong KakaoTalk, bấm [더보기(•••)] (Thêm) ở dưới cùng.
+2. Bấm [pay], rồi bấm [결제내역] (Lịch sử thanh toán) ở góc trên bên phải.
+3. Bấm vào giao dịch 굿러닝파트너.
+4. Bấm [거래확인증] (Giấy xác nhận giao dịch) ở dưới cùng để thấy [승인번호] (số phê duyệt).
+Màn hình iPhone
+[[wide:images/faq/pay-approve-kakao-iphone.jpg]]
+Màn hình Galaxy
+[[wide:images/faq/pay-approve-kakao-galaxy.jpg]]
+
+💚 Naver Pay
+1. Trong ứng dụng Naver, bấm [N Pay] ở góc trên bên trái.
+2. Bấm [결제내역] (Lịch sử thanh toán), rồi bấm [현장결제] (Thanh toán tại cửa hàng).
+3. Bấm giao dịch 굿러닝파트너 để thấy [승인번호] (số phê duyệt).
+Màn hình iPhone
+[[wide:images/faq/pay-approve-naver-iphone.jpg]]
+Màn hình Galaxy
+[[wide:images/faq/pay-approve-naver-galaxy.jpg]]
+
+❓ Nếu không thấy số phê duyệt
+- Hãy thử bấm [영수증 보기] (Xem hóa đơn) hoặc [거래확인증] (Giấy xác nhận giao dịch).
+- Nếu vẫn không có, hãy xem trong ứng dụng công ty thẻ hoặc tin nhắn thanh toán.
+💡 Tùy phiên bản ứng dụng, màn hình có thể hơi khác một chút.
