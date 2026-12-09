@@ -1956,7 +1956,7 @@ You can find the approval number in the app you paid with.
 📱 Samsung Pay (Galaxy)
 1. Swipe up from the very bottom of the screen. Your card appears.
 2. Tap the card.
-3. In the usage history, tap the 굿러닝파트너 payment.
+3. In the usage history, tap the payment shown as 굿러닝파트너 or KICC.
 4. The [승인번호] (approval number) appears.
 [[wide:images/faq/pay-approve-samsung4.jpg]]
 
@@ -1964,14 +1964,14 @@ You can find the approval number in the app you paid with.
 Apple Pay is paid with a Hyundai Card. Check it in the Hyundai Card app.
 1. Open the Hyundai Card app and tap the ☰ menu.
 2. Tap [카드 이용 내역] (Card usage) → [최근 이용 내역] (Recent usage).
-3. Tap the 굿러닝파트너 payment to see the [승인번호] (approval number).
+3. Tap the payment shown as 굿러닝파트너 or KICC to see the [승인번호] (approval number).
 ⚠️ The card number shown on the screen is different from your real card number. Please enter the approval number.
 [[wide:images/faq/pay-approve-apple4.jpg]]
 
 💛 Kakao Pay
 1. In KakaoTalk, tap [더보기(•••)] (More) at the bottom.
 2. Tap [pay], then [결제내역] (Payment history) at the top right.
-3. Tap the 굿러닝파트너 payment.
+3. Tap the payment shown as 굿러닝파트너 or KICC.
 4. Tap [거래확인증] (Transaction certificate) at the bottom to see the [승인번호] (approval number).
 iPhone screen
 [[wide:images/faq/pay-approve-kakao-iphone.jpg]]
@@ -1981,7 +1981,7 @@ Galaxy screen
 💚 Naver Pay
 1. In the Naver app, tap [N Pay] at the top left.
 2. Tap [결제내역] (Payment history), then [현장결제] (In-store payment).
-3. Tap the 굿러닝파트너 payment to see the [승인번호] (approval number).
+3. Tap the payment shown as 굿러닝파트너 or KICC to see the [승인번호] (approval number).
 iPhone screen
 [[wide:images/faq/pay-approve-naver-iphone.jpg]]
 Galaxy screen
@@ -2000,7 +2000,7 @@ Galaxy screen
 📱 三星支付（Galaxy）
 1. 从屏幕最下面往上滑，会出现卡。
 2. 点卡。
-3. 在使用记录里点 굿러닝파트너 的付款。
+3. 在使用记录里点 显示为 굿러닝파트너 或 KICC 的付款。
 4. 会出现［승인번호］（批准号）。
 [[wide:images/faq/pay-approve-samsung4.jpg]]
 
@@ -2008,14 +2008,14 @@ Galaxy screen
 Apple Pay 是用现代卡付款的。请在现代卡应用里确认。
 1. 打开现代卡应用，点 ☰ 菜单。
 2. 点［카드 이용 내역］（刷卡记录）→［최근 이용 내역］（最近记录）。
-3. 点 굿러닝파트너 的付款，就会出现［승인번호］（批准号）。
+3. 点 显示为 굿러닝파트너 或 KICC 的付款，就会出现［승인번호］（批准号）。
 ⚠️ 屏幕上显示的卡号和实体卡号不一样。请输入批准号。
 [[wide:images/faq/pay-approve-apple4.jpg]]
 
 💛 Kakao Pay
 1. 在 KakaoTalk 下面点［더보기(•••)］（更多）。
 2. 点［pay］，再点右上角［결제내역］（付款记录）。
-3. 点 굿러닝파트너 的付款。
+3. 点 显示为 굿러닝파트너 或 KICC 的付款。
 4. 点最下面的［거래확인증］（交易确认书），就会出现［승인번호］（批准号）。
 iPhone 画面
 [[wide:images/faq/pay-approve-kakao-iphone.jpg]]
@@ -2025,7 +2025,7 @@ Galaxy 画面
 💚 Naver Pay
 1. 在 Naver 应用左上角点［N Pay］。
 2. 点［결제내역］（付款记录），再点［현장결제］（现场付款）。
-3. 点 굿러닝파트너 的付款，就会出现［승인번호］（批准号）。
+3. 点 显示为 굿러닝파트너 或 KICC 的付款，就会出现［승인번호］（批准号）。
 iPhone 画面
 [[wide:images/faq/pay-approve-naver-iphone.jpg]]
 Galaxy 画面
@@ -2044,7 +2044,7 @@ Số phê duyệt xem được trong ứng dụng bạn đã dùng để thanh t
 📱 Samsung Pay (Galaxy)
 1. Vuốt lên từ mép dưới cùng của màn hình. Thẻ sẽ hiện ra.
 2. Bấm vào thẻ.
-3. Trong lịch sử sử dụng, bấm vào giao dịch 굿러닝파트너.
+3. Trong lịch sử sử dụng, bấm vào giao dịch hiện tên 굿러닝파트너 hoặc KICC.
 4. [승인번호] (số phê duyệt) sẽ hiện ra.
 [[wide:images/faq/pay-approve-samsung4.jpg]]
 
@@ -2052,14 +2052,14 @@ Số phê duyệt xem được trong ứng dụng bạn đã dùng để thanh t
 Apple Pay thanh toán bằng thẻ Hyundai. Hãy xem trong ứng dụng thẻ Hyundai.
 1. Mở ứng dụng thẻ Hyundai và bấm menu ☰.
 2. Bấm [카드 이용 내역] (Lịch sử dùng thẻ) → [최근 이용 내역] (Gần đây).
-3. Bấm giao dịch 굿러닝파트너 để thấy [승인번호] (số phê duyệt).
+3. Bấm giao dịch hiện tên 굿러닝파트너 hoặc KICC để thấy [승인번호] (số phê duyệt).
 ⚠️ Số thẻ hiện trên màn hình khác với số thẻ thật. Hãy nhập số phê duyệt.
 [[wide:images/faq/pay-approve-apple4.jpg]]
 
 💛 Kakao Pay
 1. Trong KakaoTalk, bấm [더보기(•••)] (Thêm) ở dưới cùng.
 2. Bấm [pay], rồi bấm [결제내역] (Lịch sử thanh toán) ở góc trên bên phải.
-3. Bấm vào giao dịch 굿러닝파트너.
+3. Bấm vào giao dịch hiện tên 굿러닝파트너 hoặc KICC.
 4. Bấm [거래확인증] (Giấy xác nhận giao dịch) ở dưới cùng để thấy [승인번호] (số phê duyệt).
 Màn hình iPhone
 [[wide:images/faq/pay-approve-kakao-iphone.jpg]]
@@ -2069,7 +2069,7 @@ Màn hình Galaxy
 💚 Naver Pay
 1. Trong ứng dụng Naver, bấm [N Pay] ở góc trên bên trái.
 2. Bấm [결제내역] (Lịch sử thanh toán), rồi bấm [현장결제] (Thanh toán tại cửa hàng).
-3. Bấm giao dịch 굿러닝파트너 để thấy [승인번호] (số phê duyệt).
+3. Bấm giao dịch hiện tên 굿러닝파트너 hoặc KICC để thấy [승인번호] (số phê duyệt).
 Màn hình iPhone
 [[wide:images/faq/pay-approve-naver-iphone.jpg]]
 Màn hình Galaxy
