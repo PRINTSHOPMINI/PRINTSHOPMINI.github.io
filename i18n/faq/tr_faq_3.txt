@@ -527,7 +527,7 @@ Nhưng tùy dung lượng hoặc phiên bản tệp, bố cục có thể bị v
 #a en
 ⚠️ If you have an IC card (credit/debit) or Samsung Pay, don't pay at the Toss kiosk!
 💳 At the payment step, insert your IC card into the printer machine's card reader, or hold Samsung Pay to it.
-💸 If you pay by mistake at the Toss kiosk, refunds are returned minus a fee.
+💸 Money paid at the Toss kiosk is refunded minus a fee (1,000 won or more). Pay only the exact amount.
 
 ❌ Cash and bank transfer are not accepted.
 🧾 No card? No problem! Pay first at the Toss kiosk with Apple Pay · Kakao Pay · Toss Pay · QR easy pay, and use the top-up card.
@@ -582,9 +582,17 @@ It's on the desk with the white binding·laminating machine (SAFA-BM100). Produc
 ✅ After paying, prints and copies come out, scans become files, and faxes turn the originals into a file and start sending.
 
 ⚠️ The price at the printer machine and the amount you paid at the Toss kiosk must be exactly the same.
-⚠️ Money paid at the Toss kiosk stays on the top-up card for only 20 minutes. Don't pay first; check the price at the printer machine, then pay.
+⚠️ A prepaid top-up is used only once. The money stays on the top-up card for only 20 minutes, then it disappears.
+⚠️ The top-up card isn't yours; all customers in the store share it. You can't use leftover money next time.
+⚠️ So check the price at the printer machine first, and pay exactly that amount with [선불충전] (Prepaid top-up).
 ⚠️ Don't pay twice. Double payments are refunded minus a fee.
-💡 Toss kiosk payments are refunded only to a bank account. For details, see 'When and how are refunds processed?'.
+
+💸 Toss kiosk payments are refunded only to a bank account.
+- Money paid at the Toss kiosk is refunded minus a fee (1,000 won or more).
+- If the refund amount is less than 1,000 won, nothing is left to return after the fee.
+- Only one case is refunded without a fee: after paying, the printer machine or the laminating · binding machine broke and couldn't be used.
+- In all other cases (money left over from a prepaid top-up, wrong payment, double payment, not enough products, etc.) we refund minus the fee.
+[[go:faq.html#faq-54|When and how are refunds processed?]]
 
 📖 Tap to learn how to do the job first.
 [[go:guide-print.html#store|How to print]]
@@ -595,7 +603,7 @@ It's on the desk with the white binding·laminating machine (SAFA-BM100). Produc
 #a zh
 ⚠️ 有 IC 卡（信用卡/借记卡）或三星支付的话，不要在 Toss 自助机付款！
 💳 在付款步骤，IC 卡请插入复合机的刷卡机，三星支付请直接贴上。
-💸 在 Toss 自助机付错款申请退款的，会扣除手续费后退回。
+💸 在 Toss 自助机付的款，退款时会扣除手续费（1,000 韩元以上）后退回。请只付准确的金额。
 
 ❌ 不能用现金和转账。
 🧾 没有卡也没关系！先在 Toss 自助机上用 Apple Pay·Kakao Pay·Toss Pay·二维码简易支付付款，再用充值卡使用。
@@ -650,9 +658,17 @@ It's on the desk with the white binding·laminating machine (SAFA-BM100). Produc
 ✅ 付款完成后，打印·复印会打印出来，扫描会生成文件，传真会把原件变成文件开始发送。
 
 ⚠️ 复合机的金额和在 Toss 自助机付的金额必须完全一样。
-⚠️ 在 Toss 自助机付的钱只在充值卡里保留 20 分钟。不要先付款，请在复合机上确认金额后再付款。
+⚠️ 预付充值只能用一次。充的钱只在充值卡里保留 20 分钟，之后就没了。
+⚠️ 充值卡不是您个人的，是店里所有顾客一起用的卡。剩下的钱下次不能用。
+⚠️ 所以请先在复合机上确认金额，只用［선불충전］（预付充值）准确支付要用的金额。
 ⚠️ 不要重复付款。重复付款的只退扣除手续费后的金额。
-💡 Toss 自助机的付款金额只能退到银行账户。详细内容请看“退款什么时候、怎么处理？”。
+
+💸 Toss 自助机的付款金额只能退到银行账户。
+- 在 Toss 自助机付的款，退款时会扣除手续费（1,000 韩元以上）后退回。
+- 退款金额不到 1,000 韩元的话，扣除手续费后就没有可退的金额了。
+- 不扣手续费退款的只有一种情况：付款后复合机或塑封·装订两用机故障而无法使用。
+- 其他情况（预付充值后剩下的钱、付错款、重复付款、商品数量不够等）都扣除手续费后退回。
+[[go:faq.html#faq-54|退款什么时候、怎么处理？]]
 
 📖 想先了解操作方法的话请点击。
 [[go:guide-print.html#store|查看打印方法]]
@@ -663,7 +679,7 @@ It's on the desk with the white binding·laminating machine (SAFA-BM100). Produc
 #a vi
 ⚠️ Nếu có thẻ IC (tín dụng/ghi nợ) hoặc Samsung Pay, đừng thanh toán ở máy kiosk Toss!
 💳 Ở bước thanh toán, cắm thẻ IC vào máy quẹt thẻ của máy in đa năng, Samsung Pay thì áp trực tiếp.
-💸 Nếu thanh toán nhầm ở kiosk Toss rồi hoàn tiền, sẽ trừ phí trước khi trả lại.
+💸 Tiền thanh toán ở kiosk Toss khi hoàn sẽ trừ phí (từ 1.000 won trở lên). Hãy chỉ thanh toán đúng số tiền.
 
 ❌ Không nhận tiền mặt và chuyển khoản.
 🧾 Không có thẻ cũng không sao! Hãy thanh toán trước ở máy kiosk Toss bằng Apple Pay · Kakao Pay · Toss Pay · thanh toán nhanh QR, rồi dùng thẻ nạp tiền.
@@ -718,9 +734,17 @@ It's on the desk with the white binding·laminating machine (SAFA-BM100). Produc
 ✅ Thanh toán xong, in·photo sẽ in ra, scan sẽ tạo tệp, fax sẽ chuyển bản gốc thành tệp và bắt đầu gửi.
 
 ⚠️ Số tiền ở máy in đa năng và số tiền thanh toán ở kiosk Toss phải giống hệt nhau.
-⚠️ Tiền thanh toán ở kiosk Toss chỉ nằm trong thẻ nạp tiền 20 phút. Đừng thanh toán trước; hãy kiểm tra giá ở máy in đa năng rồi mới thanh toán.
+⚠️ Nạp tiền trả trước chỉ dùng một lần. Tiền nạp chỉ nằm trong thẻ nạp tiền 20 phút, sau đó sẽ mất.
+⚠️ Thẻ nạp tiền không phải của riêng bạn mà là thẻ dùng chung cho mọi khách trong cửa hàng. Tiền còn dư không dùng được lần sau.
+⚠️ Vì vậy hãy kiểm tra giá ở máy in đa năng trước, rồi chỉ thanh toán đúng số tiền cần dùng bằng [선불충전] (Nạp tiền trả trước).
 ⚠️ Đừng thanh toán 2 lần. Thanh toán trùng chỉ được hoàn lại số tiền sau khi trừ phí.
-💡 Tiền thanh toán ở kiosk Toss chỉ hoàn vào tài khoản ngân hàng. Chi tiết xem câu 'Hoàn tiền được xử lý khi nào và như thế nào?'.
+
+💸 Tiền thanh toán ở kiosk Toss chỉ hoàn vào tài khoản ngân hàng.
+- Tiền thanh toán ở kiosk Toss khi hoàn sẽ trừ phí (từ 1.000 won trở lên) rồi trả lại.
+- Nếu số tiền hoàn dưới 1.000 won thì sau khi trừ phí sẽ không còn tiền để trả lại.
+- Chỉ có một trường hợp hoàn tiền không mất phí: sau khi thanh toán, máy in đa năng hoặc máy ép · đóng sách bị hỏng nên không dùng được.
+- Các trường hợp khác (tiền còn dư sau khi nạp trả trước, thanh toán nhầm, thanh toán trùng, không đủ số lượng sản phẩm, v.v.) đều trừ phí rồi hoàn lại.
+[[go:faq.html#faq-54|Hoàn tiền được xử lý khi nào và như thế nào?]]
 
 📖 Muốn biết cách làm trước, hãy bấm vào đây.
 [[go:guide-print.html#store|Xem cách in]]
